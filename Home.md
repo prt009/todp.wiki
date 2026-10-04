@@ -1,7 +1,14 @@
 Welcome to the todop wiki!
 
-
-after typing the name, (no hiphen `-`)
+after downloading the built package, add executable perms.
+```
+chmod +x todop
+```
+to use it without `./` from current directory,
+```
+cp todop ~/.local/bin/
+```
+after typing the name, (no hiphen `-` before args)
 ## commands:
 <pre>
 list     :to list the tasks u have.
@@ -20,9 +27,9 @@ done     :to mark as done.
 
 ### example
 <pre>
-todop add 1 "new task" "test description for this."
-todop done 1
-todop delete 1
+./todop add 1 "new task" "test description for this."
+./todop done 1
+./todop delete 1
 </pre>
 
 #### edit commands:
