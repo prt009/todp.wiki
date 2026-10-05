@@ -35,6 +35,6 @@ done     :to mark as done.
 #### edit commands:
 <pre>
 todop edit 1 t "hellllo"
-todop edit 1 t "new description"
+todop edit 1 d "new description"
 todop edit 1 td "os viva" "chapter 3,4,6"
 </pre>
