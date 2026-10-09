@@ -1,12 +1,12 @@
-Welcome to the todop wiki!
+Welcome to the todp wiki!
 
 after downloading the built package, add executable perms.
 ```
-chmod +x todop
+chmod +x todp
 ```
 to use it without `./` from current directory,
 ```
-cp todop ~/.local/bin/
+cp todp ~/.local/bin/
 ```
 after typing the name, (no hiphen `-` before args)
 ## commands:
@@ -27,14 +27,14 @@ done     :to mark as done.
 
 ### example
 <pre>
-./todop add 1 "new task" "test description for this."
-./todop done 1
-./todop delete 1
+./todp add 1 "new task" "test description for this."
+./todp done 1
+./todp delete 1
 </pre>
 
 #### edit commands:
 <pre>
-todop edit 1 t "hellllo"
-todop edit 1 d "new description"
-todop edit 1 td "os viva" "chapter 3,4,6"
+todp edit 1 t "hellllo"
+todp edit 1 d "new description"
+todp edit 1 td "os viva" "chapter 3,4,6"
 </pre>
